@@ -6,13 +6,16 @@ Use the references for framing, light, density, and materials. Make original int
 
 | Direction | Best fit | Build it this way |
 | --- | --- | --- |
-| **Tokyo after rain** | Culture, music, editorial, places, product storytelling | Put one specific human-scale scene on a dark base. Use a clear foreground edge, believable reflections, and a quiet area for the title or action. Warm storefront light or a cold tube can anchor the composition. Put rich color into the image and carry one hue into the UI if it has a job. |
+| **Tokyo after rain** | Culture, music, editorial, places, product storytelling | Put one specific human-scale scene on a dark base. Use a clear foreground edge, believable reflections, and a quiet area for the title or action. A warm storefront or a cold tube can anchor the composition. Bring color into the interface where it can lead the eye, distinguish a layer, or highlight an action. |
 | **Industrial operations** | Monitoring, schedules, audio tools, utilities | Use a broad main work surface and a quieter rail for context, filters, or instruments. Align values and units on stable axes. Get weight from dense graphite, sheet-metal seams, and crisp grouping. Suggest machinery through state and feedback on the most instrumental controls. |
 | **Institutional retrofuture** | Archives, labs, configuration, long-reading and data-entry surfaces | Use disciplined alignment, deliberate whitespace, and a bounded accent such as oxide green or muted tobacco. Warm paper, cool porcelain, or dark rubber can all work. Combine an ordinary, precise body face with restrained documentary type for timestamps or identifiers. Use repeated proportions and a quiet frame to suggest architecture. |
+| **Daylight science fiction** | Public services, editorial, field tools, light themes | Use a weathered stone, painted metal, or warm paper base. Make the daylight visible through wide tonal steps, directional shadow, and surface texture. Deep ink and a pigment accent can carry just as much character as an illuminated display. |
 
-Choose the direction that fits the workflow. A public site and its staff tool can share an ink tone, a font, and a spacing rhythm while using different density and imagery.
+Combine references by giving each a role. A music tool can use Andor's weathered enclosure, Tokyo cyan and violet around the active waveform, and Blade Runner's task-specific readouts. A case archive can use a daylight TVA reception-desk palette with Silo-like repetition for navigation. A public site and its staff tool can also share type, spacing, and materials while using different density, imagery, and light. Tokyo is one source among these, and a design can draw entirely from the film and television references.
 
 For a street palette, start with [Tokyo at night](#tokyo-at-night). For a specific film or series brief, go straight to [Andor](#andor-night-light), [Loki](#loki-the-tva), [Blade Runner](#blade-runner-instruments), or [Altered Carbon](#altered-carbon-street-and-lab).
+
+For direct manipulation, a display that responds to contact, or translucent hardware, see [Minority Report](#minority-report-2002), [Total Recall](#total-recall-2012), and [I, Robot](#i-robot-2004).
 
 ## Translate the sources
 
@@ -46,17 +49,23 @@ Compare these images before choosing a treatment. Their brightest areas have dif
 
 For a digital-futurist touch, translate the street's hierarchy into one luminous layer on a quiet structure. A timeline cursor, an active route on a map, or a white trace on a waveform can carry the same visual energy as a sign or fluorescent tube. Choose a real datum and make its label readable at rest. For a bounded image reveal or interactive graphic, see [Optional graphics and motion](graphics.md).
 
+**Set the intensity to fit the scene.** A quiet late-night service page might use amber on a small control. A music or exhibition page can place a vivid cyan emitter and a softer magenta reflection across a substantial part of its first frame. Give the brighter color a believable origin and carry the secondary hue into the reflection, one glass layer, or a neighboring panel. Leave enough space for the eye to rest and keep the next action clear. [Liam Wong, Shinjuku Glow](https://www.liamwong.com/shop/tokyo-after-dark-shinjuku-glow)
+
 ## Andor night light
 
 **Study the low light through Ghorman, Coruscant, and Yavin.** Cinematographer Christophe Nuyens describes the rainy Ghorman heist, winter twilight as a reference for that block, Coruscant city lights reflected in wet window glass, and the mix of cold moonlight and warm sources on Yavin. They give several ways to motivate a restrained night palette. [Christophe Nuyens interview and stills](https://www.pushing-pixels.org/2025/05/20/cinematography-of-andor-interview-with-christophe-nuyens.html) · [Lucasfilm production design](https://www.starwars.com/news/andor-season-2-world-building-production-design-feature)
 
 **Translate it.** Start with charcoal, slate, and weathered grey. Let cool sky or a window reveal the large forms and put a small warm lamp where people are working. Keep some material detail in the shadows. A logistics screen could use a recessed slate map, pale lettering, and a short warm line only on the selected bay. If the brief calls for motion, an occasional reflection belongs in the artwork and should leave the work surface steady.
 
+**Daylight.** Study the bright agricultural landscape of Mina-Rau and the summer light that Christophe Nuyens describes for season two's opening block, including Dedra's apartment. Keep the same attention to construction in daylight. Use warm mineral surfaces, dark ink, a little machinery color, and a shadow where one piece meets another. A daytime dispatch view can use a pale work surface and slate map, with painted oxide on the selected bay. The night version can retain that bay marker and give it the appearance of a small illuminated fixture. [Lucasfilm on Mina-Rau](https://www.starwars.com/news/andor-season-2-world-building-production-design-feature) · [Christophe Nuyens on the season's lighting](https://www.pushing-pixels.org/2025/05/20/cinematography-of-andor-interview-with-christophe-nuyens.html)
+
 ## Loki the TVA
 
 **Study Receiving and Processing and the Time Theater.** Kasra Farahani describes pairing mid-century earth tones, worn institutional finishes, and ceiling lighting built into the set. In the Time Theater, concrete, black granite, and orange glazed tile make a large, severe room with a few strong interruptions. The TVA's screen graphics extend the bureaucracy into equipment. [Kasra Farahani's production design and stills](https://zafron.com/case-loki-season-one.html) · [Cantina Creative's TVA monitors and tools](https://www.cantinacreative.com/series/loki)
 
 **Translate it.** Build an archive, queue, or settings view like a municipal filing system. Pair bone or tobacco-grey surfaces with flat oxide orange and one inset dark display for a real timeline or readout. Use steady, rectangular proportions and plainly named steps. A heading such as “Records intake” and a label such as “Awaiting review” should carry the bureaucratic character through real function. Use a restrained selection mark for the active step and reserve alert styling for actual alerts.
+
+**Daylight and brighter interiors.** Use the receiving room's built-in ceiling light and earth tones as a reference for a bright institutional interior. For an exterior reference from the series, study the open, weathered landscape of the Void. Translate their surfaces into bone laminate, warm grey concrete, deep umber lettering, and burnt orange wayfinding. A light-mode intake view can use broad warm panels and a darker inset counter. Carry the same lettering and proportions into a darker, after-hours treatment. [Kasra Farahani on Receiving and Processing and the Void](https://zafron.com/case-loki-season-one.html)
 
 ## Blade Runner instruments
 
@@ -70,8 +79,28 @@ For a digital-futurist touch, translate the street's hierarchy into one luminous
 
 **Translate it.** Use street color and density to establish place in an image-led public view. Carry a related shape or typeface into a more open, cool work area where people inspect or edit information. In a media tool, make a real scrubber or stepped control the visual signature. Show a clip name, current time, and edit state beside it. Keep the surface quiet while the source data changes.
 
+## Interactive displays and translucent materials
+
+### Minority Report (2002)
+
+**Study the Precrime workstation.** John Underkoffler worked with the filmmakers on gesture-based interaction. Screen designer Jorge Almeida describes turning overlapping snapshots and frame sequences into material an operator could examine along a timeline. [MIT News on John Underkoffler](https://news.mit.edu/2002/underkoffler-0717) · [Jorge Almeida on the screen graphics](https://www.pushing-pixels.org/2014/04/04/the-craft-of-screen-graphics-and-movie-user-interfaces-interview-with-jorge-almeida.html)
+
+**Translate it.** Build an inspector around a large working image and a visible strip of related frames. Let the selected frame carry a luminous edge or bracket that moves with the selection, and keep timestamps in a stable, legible rail. Dragging can scrub or rearrange frames. Buttons and keyboard shortcuts should support the same operations. Use transparency to suggest layered information and keep overlapping labels on readable surfaces.
+
+### Total Recall (2012)
+
+**Study the two cityscapes and the hand-phone.** Patrick Tatopoulos's United Federation of Britain pairs glass and open concrete plazas with a more formal city plan. The Colony is dense, neon-lit, and wet. The hand-phone makes an ordinary glass surface a bounded display in response to contact. [VFX team on the cityscapes and glass display](https://www.awn.com/vfxworld/reimagining-total-recall) · [Ash Thorp on the film's UI](https://motionographer.com/2012/08/06/total-recall-ui-in-depth-with-ash-thorp/)
+
+**Translate it.** Give a light theme the feel of concrete and architectural glass. Give the dark theme wet graphite and concentrated pools of cyan or amber. Carry the layout and controls across both. For a map or media viewer, reveal contextual detail in a small pane anchored to the selected place or object. A short bloom can show where the pane came from, then settle so the content is easy to read.
+
+### I, Robot (2004)
+
+**Study Sonny and the US Robotics lobby.** Tatopoulos describes an iMac inspiring the robot's semitransparent shell around a mechanical frame. The film also uses glass at architectural scale in the US Robotics lobby. These are references for a clean, tactile future built from layered materials. [Animation World Network interview and production stills](https://www.awn.com/vfxworld/i-robot-and-future-digital-effects)
+
+**Translate it.** Build a device dashboard or product page with a pale shell, a darker inset, and a clear edge that catches light. Use a single translucent region to show a real layer beneath, such as a device diagram or an image under a toolbar. Keep text and controls on surfaces with stable contrast. Carry the same seam, proportions, and signal shape into dark mode so the device still feels familiar.
+
 ## Brief an image
 
-Specify **subject, setting, camera position, crop, light source, shadow, material, and a place for the interface to breathe**. Give the image a narrative purpose or use a quiet material surface. Start with relevant project photography, licensed photography, or an original image. Use a supplied reference to infer lighting and framing. Avoid franchise stills, marks, and recognizable game HUDs in shipped assets unless the project has permission to use them.
+Specify **subject, setting, camera position, crop, light source, shadow, material, and a place for the interface to breathe**. Give the image a narrative purpose or use a quiet material surface. Study franchise stills closely. You can echo a shot's framing, lighting, material palette, sense of scale, or the way a fictional instrument communicates a task. Build original imagery and layouts around the product's own spaces, objects, and content. Use actual stills, logos, or interface artwork in shipped work only with permission.
 
 Example image brief for a film programme. Use an eye-level frame of a neighborhood cinema entrance after a shower. A ribbed shutter and concrete pier form the foreground. A side doorway casts a short amber reflection into a puddle. A single distant figure gives the door scale. Retain detail in the shadows and keep signs legible and accurate if any are visible. Crop once for the wide feature and check the narrow crop separately.

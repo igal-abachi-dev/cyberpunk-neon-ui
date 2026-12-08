@@ -12,6 +12,12 @@ Name what the effect helps someone notice, understand, or feel at this moment in
 
 Example. An audio editor can draw the current clip's waveform on Canvas 2D and update it when the clip or viewport changes. Put transport buttons, time, and keyboard scrubbing in accessible UI. An exhibition site can give a sculpture a small Three.js object viewer with drag or button controls and a still of the same view. For the glint on an ordinary button, use CSS.
 
+## Motion that responds to input
+
+- Give immediate visual press feedback and let existing control semantics handle activation. Keep a hover animation inside a stable hit area so the pointer can stay near the edge. In tools used repeatedly, favor short feedback and let people work as soon as the content is ready. A cinematic reveal can take more time on an opener or gallery when it gives the subject a strong entrance. [Emil Kowalski on animation](https://emilkowal.ski/ui/great-animations)
+- Anchor a menu, sheet, or reveal to the control or edge it comes from. If custom drag or scrubbing is needed, track the grab point while moving and allow a change of direction mid-gesture. Retarget from the visible state on interruption. Carry release velocity only when momentum helps explain the result, such as a sheet settling after a flick. Use an existing motion primitive where it supports this. Provide a control or keyboard route for gesture actions where applicable. [Apple, Designing Fluid Interfaces](https://developer.apple.com/videos/play/wwdc2018/803/)
+- Keep content visible if a reveal fails to run. For reduced motion, retain the state change with a small fade, color change, or immediate update. Exercise rapid toggles, reverse direction, and use keyboard equivalents where they exist. For a significant transition, inspect the start, midpoint, and settled state in both motion settings. [Vercel Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines) · [Impeccable](https://github.com/pbakaus/impeccable)
+
 ## Protect the interaction
 
 - Render the usable page and a static poster or simplified view first. Load the effect only when its region is relevant, using an existing lazy boundary or an idle path when appropriate. Keep navigation and input ready. Decorative canvases belong behind the content, can be `aria-hidden`, and should leave pointer and scroll interactions to the page.

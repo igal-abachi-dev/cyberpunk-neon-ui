@@ -1,6 +1,6 @@
 # Cyberpunk Neon UI
 
-A reusable frontend design skill for **Codex CLI** and **Claude Code**. It brings the framing, focused light, and tactile surfaces of cinematic science fiction to working interfaces. Use it for a Tokyo night programme, an industrial console, or a quiet retrofuturist archive.
+A reusable frontend design skill for **Codex CLI** and **Claude Code**. It brings cinematic framing, expressive neon, daylight palettes, and tactile surfaces to working interfaces. Draw on Tokyo after dark or combine ideas from the film and television references for an industrial console, a neon editorial page, or a retrofuturist archive.
 
 The [skill](skills/cyberpunk-neon-ui/SKILL.md) works with an existing stack, including React, Svelte, Astro, and Avalonia. It has no runtime dependencies. It includes [cinematography research](skills/cyberpunk-neon-ui/references/cinematography.md), [implementation patterns](skills/cyberpunk-neon-ui/references/implementation.md), a [graphics guide](skills/cyberpunk-neon-ui/references/graphics.md), and a [rendered review workflow](skills/cyberpunk-neon-ui/references/review.md). The graphics guide helps agents decide when a still or CSS is enough and when Canvas 2D, p5.js, Three.js, or WebGL can earn a place in the UI.
 
