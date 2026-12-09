@@ -9,13 +9,14 @@ Use the references for framing, light, density, and materials. Make original int
 | **Tokyo after rain** | Culture, music, editorial, places, product storytelling | Put one specific human-scale scene on a dark base. Use a clear foreground edge, believable reflections, and a quiet area for the title or action. A warm storefront or a cold tube can anchor the composition. Bring color into the interface where it can lead the eye, distinguish a layer, or highlight an action. |
 | **Industrial operations** | Monitoring, schedules, audio tools, utilities | Use a broad main work surface and a quieter rail for context, filters, or instruments. Align values and units on stable axes. Get weight from dense graphite, sheet-metal seams, and crisp grouping. Suggest machinery through state and feedback on the most instrumental controls. |
 | **Institutional retrofuture** | Archives, labs, configuration, long-reading and data-entry surfaces | Use disciplined alignment, deliberate whitespace, and a bounded accent such as oxide green or muted tobacco. Warm paper, cool porcelain, or dark rubber can all work. Combine an ordinary, precise body face with restrained documentary type for timestamps or identifiers. Use repeated proportions and a quiet frame to suggest architecture. |
+| **Instrument panel** | Music, audio, and creative tools, hardware products, players | Borrow the front panel of a synthesizer or pro audio unit. Use rounded knob caps, capsule switches, small inset displays, and thin vector traces. Let LEDs, rings, and readouts report real values. See [Synthesizers and pro audio instruments](#synthesizers-and-pro-audio-instruments). |
 | **Daylight science fiction** | Public services, editorial, field tools, light themes | Use a weathered stone, painted metal, or warm paper base. Make the daylight visible through wide tonal steps, directional shadow, and surface texture. Deep ink and a pigment accent can carry just as much character as an illuminated display. |
 
 Combine references by giving each a role. A music tool can use Andor's weathered enclosure, Tokyo cyan and violet around the active waveform, and Blade Runner's task-specific readouts. A case archive can use a daylight TVA reception-desk palette with Silo-like repetition for navigation. A public site and its staff tool can also share type, spacing, and materials while using different density, imagery, and light. Tokyo is one source among these, and a design can draw entirely from the film and television references.
 
 For a street palette, start with [Tokyo at night](#tokyo-at-night). For a specific film or series brief, go straight to [Andor](#andor-night-light), [Loki](#loki-the-tva), [Blade Runner](#blade-runner-instruments), or [Altered Carbon](#altered-carbon-street-and-lab).
 
-For direct manipulation, a display that responds to contact, or translucent hardware, see [Minority Report](#minority-report-2002), [Total Recall](#total-recall-2012), and [I, Robot](#i-robot-2004).
+For direct manipulation, a display that responds to contact, or translucent hardware, see [Minority Report](#minority-report-2002), [Total Recall](#total-recall-2012), and [I, Robot](#i-robot-2004). For control shapes, small displays, and touch surfaces taken from real instruments, see [Synthesizers and pro audio instruments](#synthesizers-and-pro-audio-instruments).
 
 ## Translate the sources
 
@@ -72,6 +73,18 @@ For a digital-futurist touch, translate the street's hierarchy into one luminous
 **Study the job behind each screen.** The 1982 ESPER sequence frames image inspection around one photograph, marked regions, and a sequence of zooms. In *2049*, Territory Studio describes a utilitarian LAPD navigation display with geographic detail and restrained symbols, a contrasting monochrome reconnaissance feed, and an austere geometric interface for Wallace Corp. These are different devices with different priorities. [ESPER sequence breakdown](https://typesetinthefuture.com/2016/06/19/bladerunner/) · [Territory Studio's screen graphics](https://territorystudio.com/project/blade-runner-2049/) · [Cantina Creative's graphics](https://www.cantinacreative.com/film/blade-runner-2049)
 
 **Translate it.** Give a photo inspector, map, or diagnostic view one dominant surface. Put zoom, pan, layers, or playback controls in a consistent strip. Show coordinates, units, scale, or frame numbers only when they help the operator compare or orient. A coordinate grid, bracket, or cursor should indicate a real location or selection and have a readable equivalent. For a utilitarian device, a small cool phosphor readout can work against graphite. For a high-end instrument, use near-monochrome geometry, clean edges, and measured spacing.
+
+## Synthesizers and pro audio instruments
+
+**Study the front panel.** Moog instruments pair dark faceplates with large knurled knobs and wooden end cheeks. Arturia's PolyBrute 12 spreads a long, sectioned panel of knobs and sliders around a small screen and adds a touch controller and ribbon strip for gestural control. The UDO Super Gemini packs a compact synth into a small, dense body with a short row of controls and a small readout. Rack DSP like Focusrite units add LED ladders, bypass lamps, and stepped encoders. Each panel tells a player what every control does at arm's length and in low light.
+
+**Translate it.**
+
+- **Shape.** Rounded knob caps, capsule switches, round LED dots, soft-cornered displays, and an occasional rail or end cheek suit a music, audio, or creative product better than a grid of hard rectangles. Carry one shape family through buttons, inputs, and players.
+- **Display.** Put a small inset screen, with white, amber, or cyan on near-black, where the product has a real readout such as a preset name, tempo, time, or parameter value. A pixel or dot-matrix texture belongs inside that bounded display or behind the hero object it frames, never across the whole page.
+- **Laser lines.** Draw waveforms, envelopes, routes, and legends as thin, precise vector lines, like an oscilloscope trace or a laser-etched panel. One bright trace can carry the energy of the page while everything around it stays calm.
+- **Touch.** An XY pad, ribbon strip, or LED ring around an encoder makes a strong signature for seeking, scrubbing, or adjusting a value. Pair each with a native input or keyboard path and a readable value.
+- **Light with a job.** A lit ring shows a value, a lamp shows armed or bypassed, and a screen shows what is selected. Keep the glow small and close to the part it describes so the panel reads as precise rather than loud.
 
 ## Altered Carbon street and lab
 
