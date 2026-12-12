@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cyberpunk Neon UI"
+  short_description: "Cinematic websites, web apps, and desktop interfaces"
+  default_prompt: "Use $cyberpunk-neon-ui to design and implement this interface, then verify the layout and interactions on its target screens."
