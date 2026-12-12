@@ -2,7 +2,9 @@
 
 A reusable frontend design skill for **Codex CLI** and **Claude Code**. It brings cinematic framing, expressive neon, daylight palettes, and tactile surfaces to working interfaces. Draw on Tokyo after dark or combine ideas from the film and television references for an industrial console, a neon editorial page, or a retrofuturist archive.
 
-The [skill](skills/cyberpunk-neon-ui/SKILL.md) works with an existing stack, including React, Svelte, Astro, and Avalonia. It has no runtime dependencies. It includes [cinematography research](skills/cyberpunk-neon-ui/references/cinematography.md), [implementation patterns](skills/cyberpunk-neon-ui/references/implementation.md), a [graphics guide](skills/cyberpunk-neon-ui/references/graphics.md), and a [rendered review workflow](skills/cyberpunk-neon-ui/references/review.md). The graphics guide helps agents decide when a still or CSS is enough and when Canvas 2D, p5.js, Three.js, or WebGL can earn a place in the UI.
+The [skill](skills/cyberpunk-neon-ui/SKILL.md) works with an existing stack, including React, Svelte, Astro, and Avalonia. It has no runtime dependencies. It includes [cinematography research](skills/cyberpunk-neon-ui/references/cinematography.md), [implementation patterns](skills/cyberpunk-neon-ui/references/implementation.md), an [Astro and Svelte site blueprint](skills/cyberpunk-neon-ui/references/astro-svelte-site.md), a [React SPA blueprint](skills/cyberpunk-neon-ui/references/react-spa-blueprint.md), [web quality gates](skills/cyberpunk-neon-ui/references/web-quality-gates.md), a [desktop apps guide](skills/cyberpunk-neon-ui/references/desktop-apps.md), a [graphics guide](skills/cyberpunk-neon-ui/references/graphics.md), and a [rendered review workflow](skills/cyberpunk-neon-ui/references/review.md). The graphics guide helps agents decide when a still or CSS is enough and when Canvas 2D, p5.js, Three.js, or WebGL can earn a place in the UI.
+
+Start with [cinematography and art direction](skills/cyberpunk-neon-ui/references/cinematography.md) for the look and atmosphere of original designs. Once that direction is clear, the optional [rendered gallery](skills/cyberpunk-neon-ui/references/gallery.md) can help resolve layout questions and [eight presets](skills/cyberpunk-neon-ui/references/presets.md) can fill gaps in color, type, or spacing. Short guides cover [website content order](skills/cyberpunk-neon-ui/references/sites.md) and [application workflows](skills/cyberpunk-neon-ui/references/apps.md).
 
 ## Install
 
@@ -57,6 +59,16 @@ Use our actual schedule, keep booking easy to find, and check the narrow layout.
 /cyberpunk-neon-ui Give our operations dashboard a tactile, industrial look.
 Make the active incident easy to spot, keep the dense table readable, and preserve keyboard navigation.
 ```
+
+## Optional checks
+
+From the repository root, run the Python 3 standard-library tests for palette contrast, starter tables, local links, gallery assets, and [Codex metadata](skills/cyberpunk-neon-ui/agents/openai.yaml).
+
+```sh
+python -B -m unittest discover -s tests -v
+```
+
+The tests check solid color pairs. For web projects, [scan source files](skills/cyberpunk-neon-ui/references/review.md#optional-source-check) for hardcoded colors, possible contrast or target size issues, and unnamed controls with Python 3.9+. Inspect the actual render for contrast over imagery, gradients, or transparency. Projects with Playwright can also [capture a local preview](skills/cyberpunk-neon-ui/references/review.md#optional-local-capture).
 
 ## ImageGen prompt
 
