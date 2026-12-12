@@ -60,6 +60,24 @@ Use our actual schedule, keep booking easy to find, and check the narrow layout.
 Make the active incident easy to spot, keep the dense table readable, and preserve keyboard navigation.
 ```
 
+```text
+I'm Ren Okafor-Sato, a night street photographer (Tokyo, Osaka and Lagos, mostly after rain, neon and wet pavement). I need a personal portfolio site. Cyberpunk and cinematic, but it should still feel like a working photographer's site, not a game UI. It needs a strong first screen, six selected series (each with a title, city, year, number of frames and a one-line note), a short about section, how I work with clients, a way to book a commission (a simple enquiry form with date, project type and message that validates and shows a clear confirmation), and a link to my print shop. I don't have final photos yet, so draw stand-in artwork with CSS or SVG. 
+```
+
+```text
+I need a landing page for ColdLine, a SaaS that monitors temperature for pharmacy and vaccine cold chains (sensors in fridges and trucks, alerts when a shipment goes out of range, audit-ready reports). The buyers are logistics and pharmacy operations managers, so it has to feel serious and trustworthy and a bit cinematic and futuristic, not like a startup template. It needs a hero with a clear demo-request action, a live-looking product preview (a monitoring view of a few shipments, one of them out of range) that actually responds when I click a shipment, a how-it-works section, pricing with three tiers and a monthly/annual switch, a few FAQs, and a demo-request form with validation and a confirmation state.
+```
+
+
+```text
+Build an online store for Verdant Lab, which sells compact hydroponic planters and sensor kits for apartments. Eight products, for example a 6-pod countertop planter, a window-mounted tower, a pH/EC probe kit, a grow-light panel, a nutrient set and a seed-pod subscription. I want a bright daylight sci-fi lab look, not a dark hacker site: cinematic and futuristic but fresh and trustworthy. It needs a product grid with filters (category and price) and sorting, a product detail view with options that change the price, a working cart (add, change quantity, remove, subtotal and a free-shipping threshold message) and a checkout form with validation. No real payment.
+```
+
+if you want to test design only without website build , add at the end:
+```text
+No external images, fonts or CDNs. One self-contained index.html, no build step, and it must work well on a phone.
+```
+
 ## Optional checks
 
 From the repository root, run the Python 3 standard-library tests for palette contrast, starter tables, local links, gallery assets, and [Codex metadata](skills/cyberpunk-neon-ui/agents/openai.yaml).
