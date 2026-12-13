@@ -55,6 +55,8 @@ For a redesign or reference match, compare both renders at the same viewport, sc
 
 At thumbnail size, find the subject, the next action, and the major groups. If a small bright badge outweighs the subject, adjust its contrast or position. At actual size, check that each label sits closer to its own field or value than to the neighboring one. Try removing a border and see if spacing alone still explains the grouping. [Nielsen Norman Group on visual hierarchy and proximity](https://www.nngroup.com/articles/principles-visual-design/)
 
+Then run a lights-off check: turn off all glow, blur, and gradients, and confirm that the subject, the main action, and the major groups are still easy to find. If they are not, fix size, spacing, alignment, or tone before adding light back.
+
 ### Check the first view across breakpoints
 
 For a new web layout, sample 320 and 390px phones, a 768 × 720 tablet, a short 1024 × 600 laptop, and a 1440px desktop. Resize through the first collision and check both sides of the layout change. Confirm that reading and keyboard order still follow the task. For a small edit, concentrate on affected sizes.
